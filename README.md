@@ -1,4 +1,9 @@
-# Id_recognition
-# Id_recognition
-# Id_recognition
-# Id_recognition
+ID RECOGNITION USING 3 METHODS
+1: USING REGEX
+2: USING APIS
+3: USING PRETRAINED MODELS
+
+
+
+
+TO USE IT, README ARE PRESENT IN EACH FOLDERS
